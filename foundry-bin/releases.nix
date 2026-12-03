@@ -1,23 +1,23 @@
 {
   version = "0.0.0";
-  timestamp = "2026-12-01T04:37:02Z";
+  timestamp = "2026-12-03T03:44:57Z";
 
   sources = {
     "x86_64-linux" = {
-      url = "https://github.com/foundry-rs/foundry/releases/download/nightly-88ebb7af9b0ea16bab5508692203c8817be81226/foundry_nightly_linux_amd64.tar.gz";
-      sha256 = "0q70kp7p19f1vllqa96ixlq8cv0l3mzqv3an27pas7v4gnnvzy1b";
+      url = "https://github.com/foundry-rs/foundry/releases/download/nightly-906c7702047a8fe2db5c4a09992a6168ad2164c0/foundry_nightly_linux_amd64.tar.gz";
+      sha256 = "10851nb3swnbnx50jgzrl9qvl94y0ngjp2bq7cn07scn5aa516qd";
     };
     "aarch64-linux" = {
-      url = "https://github.com/foundry-rs/foundry/releases/download/nightly-88ebb7af9b0ea16bab5508692203c8817be81226/foundry_nightly_linux_arm64.tar.gz";
-      sha256 = "023cp47amj236jcd2y80lij3fsrk1viks02maagd4r6yaxrknzwz";
+      url = "https://github.com/foundry-rs/foundry/releases/download/nightly-906c7702047a8fe2db5c4a09992a6168ad2164c0/foundry_nightly_linux_arm64.tar.gz";
+      sha256 = "07dws5djcg8hfsjln5mskzxszzza199jwb35ryxj3wm3hnb66xjq";
     }; 
     "x86_64-darwin" = {
-      url = "https://github.com/foundry-rs/foundry/releases/download/nightly-88ebb7af9b0ea16bab5508692203c8817be81226/foundry_nightly_darwin_amd64.tar.gz";
-      sha256 = "0yl63pg98630r95mk0b1c1par7id0y64b0g2rsps68xkzn0qjpa4";
+      url = "https://github.com/foundry-rs/foundry/releases/download/nightly-906c7702047a8fe2db5c4a09992a6168ad2164c0/foundry_nightly_darwin_amd64.tar.gz";
+      sha256 = "0553bg48nx52n1bi1089h3vvn5k47d7jh917nwfsczrwsac8wanr";
     };
     "aarch64-darwin" = {
-      url = "https://github.com/foundry-rs/foundry/releases/download/nightly-88ebb7af9b0ea16bab5508692203c8817be81226/foundry_nightly_darwin_arm64.tar.gz";
-      sha256 = "0yksdzwsyzpr9fpcfb7na6rkmng87ik1599ypgv7ip2dyacf9db3";
+      url = "https://github.com/foundry-rs/foundry/releases/download/nightly-906c7702047a8fe2db5c4a09992a6168ad2164c0/foundry_nightly_darwin_arm64.tar.gz";
+      sha256 = "1wmd5hb4n42q7dw4vgm2y45plyhq6c5m9yw3sqi1zgyn7zdqjppm";
     };
   };
 }
